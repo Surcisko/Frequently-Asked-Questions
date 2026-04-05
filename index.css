@@ -1,0 +1,75 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100svh;
+    background: url("img/project-3.jpg") no-repeat center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 5px solid red; */
+}
+
+.accordion {
+    /* border: 1px solid red; */
+    background: white;
+    border-radius: 30px;
+    padding: 30px 30px;
+    width: 55%;
+}
+
+.accordion .accordion-title {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.accordion .content-container .question {
+    padding: 18px 0px;
+    font-size: 22px;
+    cursor: pointer;
+    border-bottom: 1px solid black;
+    position: relative;
+
+    &::after {
+        content: "+";
+        position: absolute;
+        right: 5px;
+    }
+}
+
+.accordion .content-container .answer {
+    padding-top: 15px;
+    font-size: 22px;
+    line-height: 1.5;
+    width: 100%;
+
+    /* height: 0; */
+    /* overflow: hidden; */
+    transition: 0.5s;
+}
+
+/* .accordion .content-container .answer.active {
+    height: 150px;
+}
+
+.accordion .content-container .question.active {
+    font-size: 18px;
+    transition: 0.5s;
+    &::after {
+        content: "-";
+        transition: 0.5s;
+    }
+} */
+
+.accordion .content-container {
+    height: 65px;
+    overflow: hidden;
+}
+
+.accordion .content-container.active {
+    height: fit-content;
+    
+}
